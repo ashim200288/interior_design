@@ -1,0 +1,14 @@
+"use client";
+
+import { useRouter } from "next/navigation";
+
+export default function LogoutButton() {
+  const router = useRouter();
+
+  const handleLogout = () => {
+    localStorage.removeItem("auth");
+    router.push("/login");
+  };
+
+  return <button onClick={handleLogout}>Logout</button>;
+}

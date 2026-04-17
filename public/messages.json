@@ -1,0 +1,225 @@
+{
+  "conversations": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "status": "Online",
+      "avatar": "J",
+      "color": "bg-blue-500",
+      "messages": [
+        { "type": "incoming", "text": "Hi, I need interior design help", "time": "10:30 AM" },
+        { "type": "outgoing", "text": "Sure, how can I help?", "time": "10:32 AM" }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Sarah Khan",
+      "email": "sarah@example.com",
+      "status": "Offline",
+      "avatar": "S",
+      "color": "bg-purple-500",
+      "messages": [
+        { "type": "incoming", "text": "Can we reschedule meeting?", "time": "09:15 AM" }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Michael Brown",
+      "email": "michael@example.com",
+      "status": "Online",
+      "avatar": "M",
+      "color": "bg-green-500",
+      "messages": [
+        { "type": "incoming", "text": "I want a modern kitchen design", "time": "11:10 AM" }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Emma Wilson",
+      "email": "emma@example.com",
+      "status": "Offline",
+      "avatar": "E",
+      "color": "bg-pink-500",
+      "messages": [
+        { "type": "incoming", "text": "Do you work on office design?", "time": "08:45 AM" }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "David Lee",
+      "email": "david@example.com",
+      "status": "Online",
+      "avatar": "D",
+      "color": "bg-yellow-500",
+      "messages": [
+        { "type": "incoming", "text": "Need 3D interior modeling", "time": "01:20 PM" }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Sophia Ahmed",
+      "email": "sophia@example.com",
+      "status": "Offline",
+      "avatar": "S",
+      "color": "bg-red-500",
+      "messages": [
+        { "type": "incoming", "text": "Can you redesign my bedroom?", "time": "02:10 PM" }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "James Smith",
+      "email": "james@example.com",
+      "status": "Online",
+      "avatar": "J",
+      "color": "bg-indigo-500",
+      "messages": [
+        { "type": "incoming", "text": "Looking for luxury villa design", "time": "03:30 PM" }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Olivia Johnson",
+      "email": "olivia@example.com",
+      "status": "Offline",
+      "avatar": "O",
+      "color": "bg-teal-500",
+      "messages": [
+        { "type": "incoming", "text": "Need consultation for kitchen layout", "time": "04:00 PM" }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "William Garcia",
+      "email": "william@example.com",
+      "status": "Online",
+      "avatar": "W",
+      "color": "bg-orange-500",
+      "messages": [
+        { "type": "incoming", "text": "Office renovation project inquiry", "time": "05:15 PM" }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Ava Martinez",
+      "email": "ava@example.com",
+      "status": "Offline",
+      "avatar": "A",
+      "color": "bg-cyan-500",
+      "messages": [
+        { "type": "incoming", "text": "Want minimalist house design", "time": "06:20 PM" }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Noah Anderson",
+      "email": "noah@example.com",
+      "status": "Online",
+      "avatar": "N",
+      "color": "bg-blue-600",
+      "messages": [
+        { "type": "incoming", "text": "Need apartment redesign ideas", "time": "07:10 PM" }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Isabella Thomas",
+      "email": "isabella@example.com",
+      "status": "Offline",
+      "avatar": "I",
+      "color": "bg-purple-600",
+      "messages": [
+        { "type": "incoming", "text": "Can you design a studio flat?", "time": "08:00 PM" }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Liam White",
+      "email": "liam@example.com",
+      "status": "Online",
+      "avatar": "L",
+      "color": "bg-green-600",
+      "messages": [
+        { "type": "incoming", "text": "Modern office setup needed", "time": "09:00 AM" }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Mia Harris",
+      "email": "mia@example.com",
+      "status": "Offline",
+      "avatar": "M",
+      "color": "bg-pink-600",
+      "messages": [
+        { "type": "incoming", "text": "Living room redesign help", "time": "10:45 AM" }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Benjamin Clark",
+      "email": "ben@example.com",
+      "status": "Online",
+      "avatar": "B",
+      "color": "bg-yellow-600",
+      "messages": [
+        { "type": "incoming", "text": "Need villa exterior design", "time": "11:30 AM" }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Charlotte Lewis",
+      "email": "charlotte@example.com",
+      "status": "Offline",
+      "avatar": "C",
+      "color": "bg-red-600",
+      "messages": [
+        { "type": "incoming", "text": "Kitchen renovation plan needed", "time": "12:15 PM" }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Ethan Walker",
+      "email": "ethan@example.com",
+      "status": "Online",
+      "avatar": "E",
+      "color": "bg-indigo-600",
+      "messages": [
+        { "type": "incoming", "text": "Need 3D interior walkthrough", "time": "01:40 PM" }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Amelia Hall",
+      "email": "amelia@example.com",
+      "status": "Offline",
+      "avatar": "A",
+      "color": "bg-teal-600",
+      "messages": [
+        { "type": "incoming", "text": "Small apartment design help", "time": "02:25 PM" }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Lucas Allen",
+      "email": "lucas@example.com",
+      "status": "Online",
+      "avatar": "L",
+      "color": "bg-orange-600",
+      "messages": [
+        { "type": "incoming", "text": "Need office interior concept", "time": "03:50 PM" }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Harper Young",
+      "email": "harper@example.com",
+      "status": "Offline",
+      "avatar": "H",
+      "color": "bg-cyan-600",
+      "messages": [
+        { "type": "incoming", "text": "Luxury bedroom design idea", "time": "04:30 PM" }
+      ]
+    }
+  ]
+}

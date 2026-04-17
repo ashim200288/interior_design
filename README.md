@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+#  Interior Design Management System
 
-## Getting Started
 
-First, run the development server:
+The Interior Design Management System is a modern web application built to help interior designers manage their projects, clients, budgets, appointments, and communications in one place. It provides a clean dashboard interface for tracking progress, handling client interactions, and organizing workflow efficiently.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+ 🚀 Technologies Used
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+* Frontend: Next.js (App Router), React.js
+* Styling: Tailwind CSS
+* Icons: Lucide React, React Icons
+* Charts: Chart.js, react-chartjs-2
+* State Management: React Hooks (useState, useEffect)
+* Data Source: Local JSON (Mock API)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+ ✨ Key Features
 
-To learn more about Next.js, take a look at the following resources:
+1. 📊 Dashboard & Budget Tracking
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Track total budget, expenses, and remaining balance with visual charts and statistics.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+ 2. 📁 Project Management
 
-## Deploy on Vercel
+View, search, and filter projects. Click on a project to see detailed information in a modal.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+ 3. 👥 Client Management
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Manage client data including contact info, project stats, and spending details with an interactive UI.
+
+ 4. 📅 Appointment Scheduling
+
+Calendar-based system to manage appointments with monthly and list views, plus add new events.
+
+ 5. 💬 Messaging System
+
+Real-time style messaging interface with clients, including toast notifications for actions like sending messages.
+

@@ -1,0 +1,294 @@
+{
+  "clients": [
+    {
+      "name": "Sarah Johnson",
+      "location": "New York, NY",
+      "email": "sarah.j@email.com",
+      "phone": "+1 (555) 123-4567",
+      "active": 2,
+      "total": 3,
+      "spent": 28500,
+      "bg": "bg-indigo-600"
+    },
+    {
+      "name": "Michael Chen",
+      "location": "Los Angeles, CA",
+      "email": "m.chen@email.com",
+      "phone": "+1 (555) 234-5678",
+      "active": 1,
+      "total": 2,
+      "spent": 42000,
+      "bg": "bg-purple-600"
+    },
+    {
+      "name": "Emma Wilson",
+      "location": "Miami, FL",
+      "email": "emma.w@email.com",
+      "phone": "+1 (555) 345-6789",
+      "active": 1,
+      "total": 1,
+      "spent": 35000,
+      "bg": "bg-blue-600"
+    },
+    {
+      "name": "Tech Corp Ltd",
+      "location": "San Francisco, CA",
+      "email": "info@techcorp.com",
+      "phone": "+1 (555) 456-7890",
+      "active": 1,
+      "total": 2,
+      "spent": 78000,
+      "bg": "bg-blue-500"
+    },
+    {
+      "name": "Bella Vista Restaurant",
+      "location": "Chicago, IL",
+      "email": "contact@bellavista.com",
+      "phone": "+1 (555) 567-8901",
+      "active": 1,
+      "total": 2,
+      "spent": 42000,
+      "bg": "bg-orange-500"
+    },
+    {
+      "name": "Grand Hotel Group",
+      "location": "Los Angeles, CA",
+      "email": "projects@grandhotel.com",
+      "phone": "+1 (555) 678-9012",
+      "active": 1,
+      "total": 3,
+      "spent": 245000,
+      "bg": "bg-indigo-800"
+    },
+    {
+      "name": "Urban Living Co",
+      "location": "Seattle, WA",
+      "email": "hello@urbanliving.com",
+      "phone": "+1 (555) 789-0123",
+      "active": 2,
+      "total": 4,
+      "spent": 64000,
+      "bg": "bg-teal-600"
+    },
+    {
+      "name": "NextGen Interiors",
+      "location": "Austin, TX",
+      "email": "contact@nextgen.com",
+      "phone": "+1 (555) 890-1234",
+      "active": 1,
+      "total": 2,
+      "spent": 53000,
+      "bg": "bg-green-600"
+    },
+    {
+      "name": "Royal Estates",
+      "location": "Dallas, TX",
+      "email": "info@royalestates.com",
+      "phone": "+1 (555) 901-2345",
+      "active": 3,
+      "total": 5,
+      "spent": 320000,
+      "bg": "bg-rose-600"
+    },
+    {
+      "name": "Elite Designs",
+      "location": "Boston, MA",
+      "email": "contact@elitedesigns.com",
+      "phone": "+1 (555) 111-2222",
+      "active": 1,
+      "total": 1,
+      "spent": 15000,
+      "bg": "bg-yellow-600"
+    },
+    {
+      "name": "Modern Space Studio",
+      "location": "Denver, CO",
+      "email": "info@modernspace.com",
+      "phone": "+1 (555) 222-3333",
+      "active": 2,
+      "total": 3,
+      "spent": 87000,
+      "bg": "bg-blue-400"
+    },
+    {
+      "name": "Creative Interiors",
+      "location": "Portland, OR",
+      "email": "hello@creative.com",
+      "phone": "+1 (555) 333-4444",
+      "active": 1,
+      "total": 2,
+      "spent": 45000,
+      "bg": "bg-purple-500"
+    },
+    {
+      "name": "Skyline Developers",
+      "location": "New York, NY",
+      "email": "info@skyline.com",
+      "phone": "+1 (555) 444-5555",
+      "active": 4,
+      "total": 6,
+      "spent": 410000,
+      "bg": "bg-indigo-700"
+    },
+    {
+      "name": "Prime Builders",
+      "location": "San Diego, CA",
+      "email": "contact@primebuilders.com",
+      "phone": "+1 (555) 555-6666",
+      "active": 1,
+      "total": 2,
+      "spent": 68000,
+      "bg": "bg-blue-600"
+    },
+    {
+      "name": "Luxury Living Group",
+      "location": "Las Vegas, NV",
+      "email": "info@luxuryliving.com",
+      "phone": "+1 (555) 666-7777",
+      "active": 3,
+      "total": 5,
+      "spent": 290000,
+      "bg": "bg-pink-600"
+    },
+    {
+      "name": "Interior Hub",
+      "location": "Houston, TX",
+      "email": "contact@interiorhub.com",
+      "phone": "+1 (555) 777-8888",
+      "active": 2,
+      "total": 3,
+      "spent": 92000,
+      "bg": "bg-cyan-600"
+    },
+    {
+      "name": "DesignWorks",
+      "location": "Phoenix, AZ",
+      "email": "hello@designworks.com",
+      "phone": "+1 (555) 888-9999",
+      "active": 1,
+      "total": 1,
+      "spent": 21000,
+      "bg": "bg-emerald-600"
+    },
+    {
+      "name": "Urban Architects",
+      "location": "San Jose, CA",
+      "email": "info@urbanarch.com",
+      "phone": "+1 (555) 999-0000",
+      "active": 2,
+      "total": 4,
+      "spent": 110000,
+      "bg": "bg-slate-600"
+    },
+    {
+      "name": "Dream Homes Ltd",
+      "location": "Charlotte, NC",
+      "email": "contact@dreamhomes.com",
+      "phone": "+1 (555) 101-2020",
+      "active": 1,
+      "total": 2,
+      "spent": 56000,
+      "bg": "bg-indigo-500"
+    },
+    {
+      "name": "Vista Interiors",
+      "location": "Orlando, FL",
+      "email": "hello@vistainteriors.com",
+      "phone": "+1 (555) 202-3030",
+      "active": 2,
+      "total": 3,
+      "spent": 77000,
+      "bg": "bg-purple-700"
+    },
+    {
+      "name": "BlueLine Studios",
+      "location": "Atlanta, GA",
+      "email": "info@blueline.com",
+      "phone": "+1 (555) 303-4040",
+      "active": 1,
+      "total": 1,
+      "spent": 19000,
+      "bg": "bg-blue-700"
+    },
+    {
+      "name": "Urban Nest",
+      "location": "Chicago, IL",
+      "email": "contact@urbannest.com",
+      "phone": "+1 (555) 404-5050",
+      "active": 2,
+      "total": 3,
+      "spent": 88000,
+      "bg": "bg-orange-600"
+    },
+    {
+      "name": "HomeCraft Studio",
+      "location": "Nashville, TN",
+      "email": "hello@homecraft.com",
+      "phone": "+1 (555) 505-6060",
+      "active": 1,
+      "total": 2,
+      "spent": 67000,
+      "bg": "bg-red-500"
+    },
+    {
+      "name": "Metro Design Co",
+      "location": "Philadelphia, PA",
+      "email": "info@metrodesign.com",
+      "phone": "+1 (555) 606-7070",
+      "active": 3,
+      "total": 4,
+      "spent": 150000,
+      "bg": "bg-blue-800"
+    },
+    {
+      "name": "Sunset Interiors",
+      "location": "San Francisco, CA",
+      "email": "contact@sunset.com",
+      "phone": "+1 (555) 707-8080",
+      "active": 2,
+      "total": 3,
+      "spent": 98000,
+      "bg": "bg-yellow-500"
+    },
+    {
+      "name": "Apex Designs",
+      "location": "Austin, TX",
+      "email": "hello@apexdesigns.com",
+      "phone": "+1 (555) 808-9090",
+      "active": 1,
+      "total": 2,
+      "spent": 43000,
+      "bg": "bg-green-700"
+    },
+    {
+      "name": "CityScape Interiors",
+      "location": "New York, NY",
+      "email": "info@cityscape.com",
+      "phone": "+1 (555) 909-1010",
+      "active": 4,
+      "total": 6,
+      "spent": 310000,
+      "bg": "bg-indigo-900"
+    },
+    {
+      "name": "HomeStyle Pro",
+      "location": "Miami, FL",
+      "email": "contact@homestyle.com",
+      "phone": "+1 (555) 111-3333",
+      "active": 2,
+      "total": 3,
+      "spent": 86000,
+      "bg": "bg-pink-500"
+    },
+    {
+      "name": "Sky Interiors",
+      "location": "Seattle, WA",
+      "email": "hello@skyinteriors.com",
+      "phone": "+1 (555) 222-4444",
+      "active": 1,
+      "total": 2,
+      "spent": 54000,
+      "bg": "bg-cyan-500"
+    }
+  ]
+}
